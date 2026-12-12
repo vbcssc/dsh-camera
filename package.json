@@ -1,0 +1,56 @@
+{
+  "name": "dsh-camera",
+  "version": "0.2.0",
+  "description": "摄像头拍照与短视频工具 for DeepSeek Harness：camera_list 列出摄像头，camera_snapshot 拍照，camera_record 录一段不超过 10 秒的视频。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "camera",
+    "webcam",
+    "usb-camera",
+    "ffmpeg",
+    "vision",
+    "multimodal"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./devices": "./src/devices.js",
+    "./capture": "./src/capture.js",
+    "./video": "./src/video.js",
+    "./storage": "./src/storage.js",
+    "./tool-spec": "./src/tool-spec.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-syntax.mjs"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.7"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

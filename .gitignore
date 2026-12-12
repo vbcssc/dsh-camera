@@ -1,0 +1,15 @@
+node_modules/
+*.log
+
+# 测试/调试产物
+.tmp/
+_artifacts/
+*.jpg
+!test/fixtures/*.jpg
+
+# 凭证
+.env
+.npmrc
+
+# 误展开的 %SystemDrive% 目录（未转义的临时路径产物）
+%SystemDrive%/

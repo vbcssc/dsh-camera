@@ -1,0 +1,12 @@
+{
+  "name": "dsh-camera",
+  "description": "摄像头拍照与短视频录制：列出本机摄像头、拍一张照片、录一段不超过 10 秒的视频，照片与封面帧作为图片块返回。",
+  "version": "0.2.0",
+  "entry": {
+    "name": "dsh-camera",
+    "inject": [
+      "tools",
+      "attachments"
+    ]
+  }
+}
